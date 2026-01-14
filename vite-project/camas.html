@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Camas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bulma -->
+    <link
+      rel="stylesheet"
+      href="./node_modules/bulma/css/bulma.min.css"
+    />
+  </head>
+
+  <body data-page="camas">
+    <section class="section">
+      <div class="container">
+        <h1 class="title">Camas disponibles</h1>
+
+        <div id="alerts"></div>
+        <div id="camasTable"></div>
+
+        <hr />
+
+        <div class="box">
+          <h2 class="subtitle">Asignar cama</h2>
+
+          <div class="field">
+            <label class="label">ID Cama</label>
+            <div class="control">
+              <input id="ID_Cama" class="input" type="number" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label">ID Paciente</label>
+            <div class="control">
+              <input id="ID_Paciente" class="input" type="number" />
+            </div>
+          </div>
+
+          <button id="btnAsignar" class="button is-primary">
+            Asignar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Doctores</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bulma CSS -->
+    <link
+      rel="stylesheet"
+      href="./node_modules/bulma/css/bulma.min.css"
+    />
+  </head>
+
+  <body data-page="doctores">
+    <section class="section">
+      <div class="container">
+        <h1 class="title">Doctores</h1>
+
+        <!-- Alerts -->
+        <div id="alerts"></div>
+
+        <!-- Doctors table -->
+        <div id="doctoresTable"></div>
+
+        <hr />
+
+        <!-- Create doctor -->
+        <div class="box">
+          <h2 class="subtitle">Agregar doctor</h2>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Nombre</label>
+              <input id="Nombre" class="input" />
+            </div>
+
+            <div class="column">
+              <label class="label">Apellido</label>
+              <input id="Apellido" class="input" />
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Especialidad</label>
+              <input id="Especialidad" class="input" />
+            </div>
+
+            <div class="column">
+              <label class="label">Teléfono</label>
+              <input id="Teléfono" class="input" />
+            </div>
+
+            <div class="column">
+              <label class="label">Email</label>
+              <input id="Email" class="input" type="email" />
+            </div>
+          </div>
+
+          <button id="btnCrear" class="button is-primary">
+            Guardar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
