@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ingresos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="./node_modules/bulma/css/bulma.min.css" />
+  </head>
+
+  <body data-page="ingresos">
+    <div id="navbar"></div>
+    <section class="section">
+
+      <div class="container">
+        <h1 class="title">Ingresos</h1>
+
+        <!-- Alerts -->
+        <div id="alerts"></div>
+        <div class="box">
+            <div class="columns">
+                <div class="column">
+                <label class="label">Año</label>
+                <input id="fAnio" class="input" type="number" placeholder="2026" />
+                </div>
+
+                <div class="column">
+                <label class="label">Mes</label>
+                <input
+                    id="fMes"
+                    class="input"
+                    type="number"
+                    min="1"
+                    max="12"
+                    placeholder="1-12"
+                />
+                </div>
+
+                <div class="column is-flex is-align-items-flex-end">
+                <button id="btnFiltrar" class="button is-link">
+                    Filtrar
+                </button>
+                </div>
+            </div>
+        </div>
+        <!-- Ingresos table -->
+        <div id="ingresosTable"></div>
+
+        <hr />
+
+        <!-- Create ingreso -->
+        <div class="box">
+          <h2 class="subtitle">Agregar ingreso</h2>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">ID_Paciente</label>
+              <input id="ID_Paciente" class="input" type="number" />
+            </div>
+
+            <div class="column">
+              <label class="label">ID_Doctor</label>
+              <input id="ID_Doctor" class="input" type="number" />
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Fecha_de_Ingreso</label>
+              <input id="Fecha_de_Ingreso" class="input" type="date" />
+            </div>
+
+            <div class="column">
+              <label class="label">Fecha_de_Egreso</label>
+              <input id="Fecha_de_Egreso" class="input" type="date" />
+              <p class="help">Opcional</p>
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Diagnóstico</label>
+              <input id="Diagnóstico" class="input" />
+            </div>
+          </div>
+
+          <button id="btnCrear" class="button is-primary">
+            Guardar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

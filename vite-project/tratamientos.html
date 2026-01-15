@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tratamientos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="./node_modules/bulma/css/bulma.min.css" />
+  </head>
+
+  <body data-page="tratamientos">
+    <div id="navbar"></div>
+    <section class="section">
+      <div class="container">
+        <h1 class="title">Tratamientos</h1>
+
+        <!-- Alerts -->
+        <div id="alerts"></div>
+
+        <!-- Create tratamiento -->
+        <div class="box">
+          <h2 class="subtitle">Agregar tratamiento</h2>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">ID_Ingreso</label>
+              <input id="ID_Ingreso" class="input" type="number" />
+            </div>
+
+            <div class="column">
+              <label class="label">ID_Servicio</label>
+              <input id="ID_Servicio" class="input" type="number" />
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Fecha_de_Tratamiento</label>
+              <input id="Fecha_de_Tratamiento" class="input" type="date" />
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Descripción</label>
+              <input id="Descripción" class="input" placeholder="Opcional" />
+            </div>
+          </div>
+
+          <button id="btnCrear" class="button is-primary">
+            Guardar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
