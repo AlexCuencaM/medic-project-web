@@ -1,10 +1,10 @@
 export interface DoctoresDto {
-  ID_Doctor: number;
-  Nombre: string;
-  Apellido: string;
-  Especialidad: string;
-  Teléfono?: string | null;
-  Email?: string | null;
+  id: number;
+  nombre: string;
+  apellido: string;
+  especialidad: string;
+  telefono?: string | null;
+  email?: string | null;
 }
 
 export interface CrearDoctorRequestDto {

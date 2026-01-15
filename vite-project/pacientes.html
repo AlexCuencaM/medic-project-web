@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pacientes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bulma CSS -->
+    <link
+      rel="stylesheet"
+      href="./node_modules/bulma/css/bulma.min.css"
+    />
+  </head>
+
+  <body data-page="pacientes">
+    <section class="section">
+      <div class="container">
+        <h1 class="title">Pacientes</h1>
+
+        <!-- Alerts -->
+        <div id="alerts"></div>
+
+        <!-- Pacientes table -->
+        <div id="pacientesTable"></div>
+
+        <hr />
+
+        <!-- Create paciente -->
+        <div class="box">
+          <h2 class="subtitle">Agregar paciente</h2>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Nombre</label>
+              <input id="Nombre" class="input" />
+            </div>
+
+            <div class="column">
+              <label class="label">Apellido</label>
+              <input id="Apellido" class="input" />
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Fecha_de_Nacimiento</label>
+              <input id="Fecha_de_Nacimiento" class="input" type="date" />
+            </div>
+
+            <div class="column">
+              <label class="label">Dirección</label>
+              <input id="Dirección" class="input" />
+            </div>
+          </div>
+
+          <div class="columns">
+            <div class="column">
+              <label class="label">Teléfono</label>
+              <input id="Teléfono" class="input" />
+            </div>
+
+            <div class="column">
+              <label class="label">Email</label>
+              <input id="Email" class="input" type="email" />
+            </div>
+          </div>
+
+          <button id="btnCrear" class="button is-primary">
+            Guardar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

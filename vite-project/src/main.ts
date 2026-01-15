@@ -1,6 +1,6 @@
-import 'bulma/css/bulma.css';
 import { initCamasPage } from './pages/camas.pages';
 import { initDoctoresPage } from './pages/doctores.page';
+import { initPacientesPage } from './pages/pacientes.page';
 
 const page = document.body.dataset.page;
 
@@ -10,6 +10,9 @@ case "doctores":
     break;
   case "camas":
     initCamasPage();
+    break;
+  case "pacientes":
+    initPacientesPage();
     break;
   default:
     // no-op

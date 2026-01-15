@@ -37,12 +37,12 @@ async function cargarDoctores() {
     ];
 
     const rows = doctores.map(d => [
-      String(d.ID_Doctor),
-      d.Nombre,
-      d.Apellido,
-      d.Especialidad,
-      d.Teléfono ?? "-",
-      d.Email ?? "-",
+      String(d.id),
+      d.nombre,
+      d.apellido,
+      d.especialidad,
+      d.telefono ?? "-",
+      d.email ?? "-",
     ]);
 
     cont.innerHTML = simpleTable(headers, rows);
